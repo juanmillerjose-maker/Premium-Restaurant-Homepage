@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience exceptional dining at Lumière - where culinary artistry meets timeless elegance. Premium French cuisine in an intimate atmosphere.">
+    <meta name="keywords" content="restaurant, fine dining, French cuisine, premium dining, reservation">
+    <meta property="og:title" content="Lumière - Experience Exceptional Dining">
+    <meta property="og:description" content="Where culinary artistry meets timeless elegance. Premium French cuisine in an intimate atmosphere.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/hero-bg.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lumière - Experience Exceptional Dining">
+    <meta name="twitter:description" content="Where culinary artistry meets timeless elegance.">
+    <title>Lumière - Experience Exceptional Dining</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Lumière Home">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Lumière</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link" data-section="home">Home</a>
+                <a href="#menu" class="nav-link" data-section="menu">Menu</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <a href="#reservation" class="btn btn-primary nav-cta">Reserve a Table</a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="hero-bg" aria-hidden="true">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Crect fill='%231a1a1a' width='1920' height='1080'/%3E%3Crect x='100' y='100' width='1720' height='880' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='960' y='540' font-family='Georgia,serif' font-size='48' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3ELUMI%C3%88RE%3C/text%3E%3C/svg%3E" alt="" loading="eager">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">Est. 2018</div>
+                <h1 id="hero-title" class="hero-title">Experience Exceptional Dining</h1>
+                <p class="hero-description">Where culinary artistry meets timeless elegance. Discover a symphony of flavors crafted with passion, precision, and the finest seasonal ingredients.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary btn-lg">Explore Our Menu</a>
+                    <a href="#reservation" class="btn btn-secondary btn-lg">Reserve a Table</a>
+                </div>
+                <div class="hero-scroll" aria-hidden="true">
+                    <span>Scroll to explore</span>
+                    <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 5v14M19 12l-7 7-7-7"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="featured-dishes" aria-labelledby="dishes-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-badge">Our Signature</span>
+                    <h2 id="dishes-title" class="section-title">Featured Dishes</h2>
+                    <p class="section-description">A curated selection of our most celebrated creations, each telling a story of tradition reimagined.</p>
+                </header>
+                <div class="dishes-grid" id="dishesGrid">
+                    <!-- Dishes will be rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image" aria-hidden="true">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000'%3E%3Crect fill='%231a1a1a' width='800' height='1000'/%3E%3Crect x='50' y='50' width='700' height='900' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='400' y='500' font-family='Georgia,serif' font-size='32' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3ECHEF ANTOINE DUBOIS%3C/text%3E%3C/svg%3E" alt="Chef preparing a signature dish" loading="lazy">
+                        <div class="image-accent"></div>
+                    </div>
+                    <div class="about-content">
+                        <header class="section-header section-header-left">
+                            <span class="section-badge">Our Story</span>
+                            <h2 id="about-title" class="section-title">A Legacy of Culinary Excellence</h2>
+                            <p class="section-description">Founded in 2018, Lumière was born from a vision to create a dining experience that transcends the ordinary. Our Michelin-starred Chef Antoine Dubois brings three decades of experience from the finest kitchens of Paris, Lyon, and Tokyo.</p>
+                        </header>
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon">✦</div>
+                                <div>
+                                    <h3>Seasonal Ingredients</h3>
+                                    <p>Sourced daily from local farms and artisan producers</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">✦</div>
+                                <div>
+                                    <h3>Artisanal Techniques</h3>
+                                    <p>Time-honored methods refined for the modern palate</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">✦</div>
+                                <div>
+                                    <h3>Curated Wine Program</h3>
+                                    <p>Over 300 labels selected by our head sommelier</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="#about" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="dining-experience" aria-labelledby="experience-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-badge">The Atmosphere</span>
+                    <h2 id="experience-title" class="section-title">Dining Experience</h2>
+                    <p class="section-description">Immerse yourself in an ambiance where every detail has been considered.</p>
+                </header>
+                <div class="experience-grid">
+                    <div class="experience-item experience-large">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 1200'%3E%3Crect fill='%231a1a1a' width='1200' height='1200'/%3E%3Crect x='60' y='60' width='1080' height='1080' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='600' y='600' font-family='Georgia,serif' font-size='36' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3EMAIN DINING ROOM%3C/text%3E%3C/svg%3E" alt="Elegant dining room interior" loading="lazy">
+                        <div class="experience-overlay">
+                            <h3>Main Dining Room</h3>
+                            <p>Intimate seating for 60 guests</p>
+                        </div>
+                    </div>
+                    <div class="experience-item">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Crect fill='%231a1a1a' width='800' height='800'/%3E%3Crect x='40' y='40' width='720' height='720' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='400' y='400' font-family='Georgia,serif' font-size='28' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3EPRIVATE SALON%3C/text%3E%3C/svg%3E" alt="Private dining area" loading="lazy">
+                        <div class="experience-overlay">
+                            <h3>Private Salon</h3>
+                            <p>Exclusive events up to 16</p>
+                        </div>
+                    </div>
+                    <div class="experience-item">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Crect fill='%231a1a1a' width='800' height='800'/%3E%3Crect x='40' y='40' width='720' height='720' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='400' y='400' font-family='Georgia,serif' font-size='28' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3EWINE CELLAR%3C/text%3E%3C/svg%3E" alt="Wine cellar" loading="lazy">
+                        <div class="experience-overlay">
+                            <h3>Wine Cellar</h3>
+                            <p>300+ curated vintages</p>
+                        </div>
+                    </div>
+                    <div class="experience-item experience-wide">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 600'%3E%3Crect fill='%231a1a1a' width='1200' height='600'/%3E%3Crect x='60' y='30' width='1080' height='540' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='600' y='300' font-family='Georgia,serif' font-size='36' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3ECHEF%27S TABLE%3C/text%3E%3C/svg%3E" alt="Chef's table experience" loading="lazy">
+                        <div class="experience-overlay">
+                            <h3>Chef's Table</h3>
+                            <p>Front-row culinary theater</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials" aria-labelledby="testimonials-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-badge">Guest Voices</span>
+                    <h2 id="testimonials-title" class="section-title">Testimonials</h2>
+                    <p class="section-description">What our guests say about their experience at Lumière.</p>
+                </header>
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <!-- Testimonials will be rendered by JS -->
+                    </div>
+                    <div class="slider-controls" aria-label="Testimonial navigation">
+                        <button class="slider-btn prev-btn" id="prevTestimonial" aria-label="Previous testimonial">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                        </button>
+                        <div class="slider-dots" id="sliderDots" aria-label="Select testimonial"></div>
+                        <button class="slider-btn next-btn" id="nextTestimonial" aria-label="Next testimonial">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservation" class="reservation-cta" aria-labelledby="reservation-title">
+            <div class="reservation-bg" aria-hidden="true">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'%3E%3Crect fill='%231a1a1a' width='1920' height='1080'/%3E%3Crect x='100' y='100' width='1720' height='880' fill='none' stroke='%23c9a86c' stroke-width='1' opacity='0.1'/%3E%3Ctext x='960' y='540' font-family='Georgia,serif' font-size='48' fill='%23c9a86c' opacity='0.3' text-anchor='middle' dominant-baseline='middle'%3ERESERVE YOUR TABLE%3C/text%3E%3C/svg%3E" alt="">
+                <div class="reservation-overlay"></div>
+            </div>
+            <div class="container">
+                <div class="reservation-content">
+                    <div class="reservation-badge">Reserve Your Experience</div>
+                    <h2 id="reservation-title" class="reservation-title">Reserve a Table</h2>
+                    <p class="reservation-description">Join us for an unforgettable dining experience. Our reservation system connects you directly with our host team.</p>
+                    <a href="#contact" class="btn btn-primary btn-lg reservation-btn">Reserve a Table</a>
+                    <p class="reservation-note">Or call us at <a href="tel:+15550123456">+1 (555) 012-3456</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo" aria-label="Lumière Home">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">Lumière</span>
+                    </a>
+                    <p class="footer-tagline">Where culinary artistry meets timeless elegance. An exceptional dining experience in the heart of the city.</p>
+                    <div class="social-links" aria-label="Social media">
+                        <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                        <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                        <a href="#" class="social-link" aria-label="Twitter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83 7 7 0 0 0 2.23-4.44"/></svg></a>
+                    </div>
+                </div>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-nav" aria-label="Dining options">
+                    <h4>Dining</h4>
+                    <ul>
+                        <li><a href="#menu">Tasting Menu</a></li>
+                        <li><a href="#menu">À La Carte</a></li>
+                        <li><a href="#menu">Wine Pairing</a></li>
+                        <li><a href="#reservation">Private Dining</a></li>
+                        <li><a href="#reservation">Chef's Table</a></li>
+                    </ul>
+                </nav>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <address>
+                        <p>128 Rue de la Gastronomie</p>
+                        <p>New York, NY 10001</p>
+                        <p><a href="tel:+15550123456">+1 (555) 012-3456</a></p>
+                        <p><a href="mailto:reservations@lumiere-restaurant.com">reservations@lumiere-restaurant.com</a></p>
+                    </address>
+                    <div class="hours">
+                        <p><strong>Hours</strong></p>
+                        <p>Tue–Thu: 5:30 PM – 10:00 PM</p>
+                        <p>Fri–Sat: 5:30 PM – 11:00 PM</p>
+                        <p>Sun–Mon: Closed</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2025 Lumière. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
